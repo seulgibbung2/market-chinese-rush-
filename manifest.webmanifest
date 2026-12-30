@@ -1,0 +1,16 @@
+{
+  "name": "111문장 시장 배틀 러시",
+  "short_name": "배틀 러시",
+  "description": "구포·부전시장 중국어 111문장 말하기 배틀 (실시간 마이크 자동 채점)",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#160e0a",
+  "theme_color": "#9c3b1e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
